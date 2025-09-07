@@ -1,0 +1,11 @@
+filebeat.inputs:
+- type: log
+  enabled: true
+  paths:
+    - /media/sf_buttercup-shared/mailsv/*.log
+    - /media/sf_buttercup-shared/vendor_sales/*.csv
+    - /media/sf_buttercup-shared/www1/*.log
+    - /media/sf_buttercup-shared/www2/*.log
+    - /media/sf_buttercup-shared/www3/*.log
+output.logstash:
+  hosts: ["localhost:5044"]
